@@ -1,0 +1,21 @@
+<h2>Edit Profile</h2>
+
+<div ng-if="user">
+  <form name="editForm" ng-submit="saveProfile()" novalidate>
+    <label>Name:</label><br>
+    <input type="text" ng-model="user.name" required><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" ng-model="user.email" required><br><br>
+
+    <label>Phone:</label><br>
+    <input type="text" ng-model="user.phone" required><br><br>
+
+    <button type="submit">Save</button>
+  </form>
+</div>
+<p>{{ 5 + 5 }}</p>
+<div ng-if="!user">
+  <p>Loading user data...</p>
+  <script src="app.js"></script>
+</div>

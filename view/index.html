@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en" ng-app="spaApp">
+<head>
+  <meta charset="UTF-8">
+  <title>Single Page Application (SPA)</title>
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular-route.min.js"></script>
+  
+  <style>
+    body {
+      font-family: Arial;
+      margin: 20px;
+    }
+    nav a {
+      margin-right: 15px;
+      text-decoration: none;
+      color: blue;
+    }
+    nav a.active {
+      font-weight: bold;
+      color: darkblue;
+    }
+  </style>
+</head>
+<body>
+  <h1>AngularJS SPA Dashboard</h1>
+  
+  <nav>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="viewProfile.html">View Profile</a>
+    <a href="editProfile.html">Edit Profile</a>
+  </nav>
+  <hr>
+
+  <div ng-view></div>
+  <script src="app.js"></script>
+</body>
+</html>
